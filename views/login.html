@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>Login</h2>
+
+        <form action="/login" method="POST">
+
+            <div class="input-group">
+
+                <label>Email</label>
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    required>
+
+            </div>
+
+            <div class="options">
+
+                <label>
+
+                    <input type="checkbox" name="remember">
+
+                    Remember Me
+
+                </label>
+
+                <button type="button" onclick="togglePassword()">
+
+                    Show Password
+
+                </button>
+
+            </div>
+
+            <button id="loginBtn" type="submit">
+             Login
+            </button>
+
+            <p>
+
+                Don't have an account?
+
+                <a href="/">Register</a>
+
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="/js/validation.js"></script>
+
+</body>
+</html>
+<footer>
+
+<p>© 2026 Authentication System | Developed by Munna</p>
+
+</footer>
